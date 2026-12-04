@@ -1,0 +1,11 @@
+player,position,team,next_opp,prop,side,line,book,odds,proj,model_p,fair_p,edge,ev_per_100,games,snaps_last4,role_change,kickoff,note
+Cam Ward,QB,TEN,WAS,Pass yds,Over,187.5,BetMGM,100,246.561,0.553,0.465,0.087,10.531,11.0,1.0,0.286,2026-12-06T18:00:00Z,
+Bucky Irving,RB,TB,LAC,Receptions,Under,2.5,Bovada,130,2.248,0.485,0.408,0.076,11.493,11.0,0.65,0.082,2026-12-06T18:00:00Z,
+Jacory Croskey-Merritt,RB,WAS,TEN,Receptions,Under,1.5,FanDuel,128,1.352,0.485,0.41,0.075,10.569,7.0,0.41,0.163,2026-12-06T18:00:00Z,
+Chuba Hubbard,RB,CAR,MIN,Rush yds,Over,68.5,FanDuel,-114,115.755,0.573,0.5,0.073,7.602,11.0,0.86,0.307,2026-12-06T21:25:00Z,
+Trevor Lawrence,QB,JAX,CHI,Pass yds,Over,215.5,DraftKings,-112,281.857,0.571,0.5,0.071,8.16,11.0,1.0,0.115,2026-12-06T18:00:00Z,
+Stefon Diggs,WR,WAS,TEN,Receptions,Over,4.5,FanDuel,116,5.612,0.503,0.433,0.07,8.719,10.0,0.62,0.064,2026-12-06T18:00:00Z,
+Gunnar Helm,TE,TEN,WAS,Receptions,Over,2.5,FanDuel,106,3.611,0.524,0.454,0.07,7.908,10.0,0.76,0.346,2026-12-06T18:00:00Z,
+AJ Barner,TE,SEA,DAL,Rec yds,Under,27.5,BetMGM,-115,17.445,0.568,0.5,0.068,6.102,11.0,0.88,0.27,2026-12-08T01:15:00Z,
+Brian Thomas Jr.,WR,JAX,CHI,Receptions,Under,1.5,BetMGM,125,1.44,0.481,0.417,0.064,8.192,10.0,0.55,0.0,2026-12-06T18:00:00Z,
+C.J. Stroud,QB,HOU,PIT,Pass yds,Over,214.5,BetRivers,-117,285.002,0.566,0.503,0.063,5.044,11.0,0.97,0.04,2026-12-07T01:20:00Z,
