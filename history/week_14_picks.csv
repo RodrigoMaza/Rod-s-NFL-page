@@ -1,0 +1,11 @@
+player,position,team,next_opp,prop,side,line,book,odds,proj,model_p,fair_p,edge,ev_per_100,games,snaps_last4,role_change,kickoff,note
+Trevor Lawrence,QB,JAX,PIT,Pass yds,Over,228.5,BetOnline.ag,110,262.613,0.529,0.447,0.081,10.988,12.0,1.0,0.063,2026-12-15T01:15:00Z,
+Jonah Coleman,RB,DEN,NYJ,Receptions,Over,2.5,FanDuel,116,3.638,0.514,0.433,0.081,10.964,8.0,0.71,0.308,2026-12-13T18:00:00Z,
+Blake Corum,RB,LA,SF,Receptions,Under,2.5,BetMGM,100,1.861,0.54,0.465,0.075,8.002,12.0,0.61,0.232,2026-12-13T21:25:00Z,
+Quentin Johnston,WR,LAC,LV,Receptions,Under,1.5,BetMGM,125,1.343,0.49,0.417,0.073,10.239,11.0,0.76,0.238,2026-12-13T21:05:00Z,
+Derrick Henry,RB,BAL,TB,Rec yds,Under,11.5,Bovada,-110,7.28,0.56,0.49,0.07,6.883,12.0,0.52,0.143,2026-12-13T18:00:00Z,
+Colby Parkinson,TE,LA,SF,Rec yds,Under,22.5,BetMGM,-115,13.93,0.567,0.5,0.067,6.072,10.0,0.77,0.161,2026-12-13T21:25:00Z,
+Mason Taylor,TE,NYJ,DEN,Receptions,Over,2.5,FanDuel,144,2.876,0.45,0.383,0.067,9.774,9.0,0.75,0.167,2026-12-13T18:00:00Z,
+Rashid Shaheed,WR,SEA,NYG,Receptions,Under,1.5,BetMGM,125,1.472,0.479,0.417,0.062,7.73,10.0,0.49,0.342,2026-12-13T21:25:00Z,
+Jalen Coker,WR,CAR,NO,Receptions,Under,3.5,FanDuel,104,2.987,0.52,0.458,0.062,6.148,11.0,0.84,0.28,2026-12-13T18:00:00Z,
+Ja'Marr Chase,WR,CIN,KC,Receptions,Under,6.5,FanDuel,128,6.338,0.472,0.41,0.062,7.515,12.0,0.89,0.061,2026-12-13T18:00:00Z,
